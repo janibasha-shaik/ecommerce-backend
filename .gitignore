@@ -1,0 +1,27 @@
+HELP.md
+
+target/
+build/
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.vscode/
+
+# Local Spring profile
+src/main/resources/application-local.yml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment files
+.env
+.env.*
