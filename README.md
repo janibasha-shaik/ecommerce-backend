@@ -133,7 +133,8 @@ src
 | Method | Endpoint | Description |
 |---------|----------|-------------|
 | POST | `/api/auth/register` | Register a new user |
-| POST | `/api/auth/login` | Login and receive JWT |
+| POST | `/api/auth/login` | Login and receive access and refresh tokens |
+| POST | `/api/auth/refresh` | Generate a new access token using a valid refresh token |
 
 ---
 
